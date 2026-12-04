@@ -1,0 +1,8 @@
+work/
+outputs/
+.taste-skill/
+node_modules/
+.env
+.env.*
+*.pem
+*.key
