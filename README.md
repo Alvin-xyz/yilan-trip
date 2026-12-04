@@ -1,6 +1,6 @@
 # 宜蘭・慢慢旅行
 
-兩天一夜的互動旅行手冊，保留 A／B 行程、四種手作選擇、Google Maps 地圖與多站導航、每人及全團預算、行前清單及網址分享。
+兩天一夜的互動旅行手冊，保留 A／B 行程、四種手作選擇、Google Maps 地圖與多站導航、行前清單及網址分享。
 
 網站：https://Alvin-xyz.github.io/yilan-trip/
 
@@ -19,4 +19,6 @@ GitHub Pages 使用 `main` 分支的 `/` 根目錄發布。入口是根目錄 `i
 
 ## 資料與隱私
 
-預算在訪客瀏覽器內計算；勾選清單只儲存在該瀏覽器的 localStorage。網站沒有分析追蹤器或後端資料庫。Google Maps 與 Google Fonts 由第三方提供。不要將私人資料、API Key、Token、民宿門鎖密碼或帳號憑證加入公開儲存庫。
+勾選清單只儲存在該瀏覽器的 localStorage。網站沒有分析追蹤器或後端資料庫。Google Maps 與 Google Fonts 由第三方提供。不要將私人資料、API Key、Token、民宿門鎖密碼或帳號憑證加入公開儲存庫。
+
+首頁 banner：PP Xuan，[Guishan Island, Yilan](https://commons.wikimedia.org/wiki/File:Guishan_Island,_Yilan.jpg)，CC0 1.0；裁切及縮圖。
